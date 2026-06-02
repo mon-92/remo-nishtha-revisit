@@ -176,10 +176,10 @@ export default function App() {
             {day5Complete && (
               <div className="bg-gradient-to-b from-stone-800/90 to-stone-950/90 border-2 border-amber-500/40 p-8 rounded-2xl shadow-2xl text-left max-w-2xl mx-auto space-y-4 backdrop-blur-md animate-fade-in mt-6">
                 <span className="text-3xl block text-center">🏆</span>
-                <h2 className="text-2xl font-serif font-bold text-amber-400 text-center tracking-wide">The Journey Continues...</h2>
+                <h2 className="text-2xl font-serif font-bold text-amber-400 text-center tracking-wide">Our journey and the book continues...</h2>
                 <div className="text-stone-200 text-sm leading-relaxed font-sans space-y-3 pt-2">
                   <p></p>
-                  <p className="font-serif italic text-amber-500/90 text-right pt-4 font-semibold">— Forever yours, Mon</p>
+                  <p className="font-serif italic text-amber-500/90 text-right pt-4 font-semibold"> - ReMo </p>
                 </div>
               </div>
             )}
