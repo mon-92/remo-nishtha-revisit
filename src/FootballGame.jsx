@@ -123,7 +123,7 @@ export default function FootballGame({ onGameWon, isComplete }) {
         if (keysPressed.current['ArrowRight'] || keysPressed.current['KeyD']) mon.x += mon.speed;
 
         // Clamp Mon to the pitch boundaries
-        mon.x = Math.max(mon.radius + 6, Math.min(w / 2 - 10, mon.x)); // Confined to left half
+        mon.x = Math.max(mon.radius + 6, Math.min(w - mon.radius - 6, mon.x)); // full pitch movement
         mon.y = Math.max(mon.radius + 6, Math.min(h - mon.radius - 6, mon.y));
 
         // Sync Re's positions directly out of the incoming socket logs
@@ -208,7 +208,7 @@ export default function FootballGame({ onGameWon, isComplete }) {
         if (keysPressed.current['ArrowRight'] || keysPressed.current['KeyD']) re.x += re.speed;
 
         // Clamp Re inside the right half of the pitch fields
-        re.x = Math.max(w / 2 + 10, Math.min(w - re.radius - 6, re.x));
+        re.x = Math.max(re.radius + 6, Math.min(w - re.radius - 6, re.x)); // Full pitch freedom
         re.y = Math.max(re.radius + 6, Math.min(h - re.radius - 6, re.y));
 
         gameStateRef.current.reX = re.x;
