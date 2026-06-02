@@ -1,0 +1,47 @@
+    {
+      id: 'q1',
+      question: "What did Mon say about his initial thoughts about Re?",
+      options: [
+        "He wondered if she would never return his pen",
+        "He thought she was probably too poor to buy a book and a pen",
+        "Renee? She's probably some catholic girl who's come to explore Hindustani cos she\
+        even asked a (good) question about harmonisation that got the teachers thinking too",
+      ],
+      correctAnswer: "Renee? She's probably some catholic girl who's come to explore Hindustani cos she\
+        even asked a (good) question about harmonisation that got the teachers thinking too"
+    },
+    {
+      id: 'q2',
+      question: "What did Mon feel like after the session was over and Re said \"Ok, goodnight then\"\
+      ? (with that Re smile he saw for the first time)",
+      options: [
+        "Yeah yeah goodnight..damn need to find a way to hit that",
+        "Goodnight? :(",
+        "Whew yeah, goodnight already",
+        "Goodnighttt. Hmm who's the next girl I gotta shoot my shot to here?"
+      ],
+      correctAnswer: "Goodnight? :("
+    },
+    {
+      id: 'q3',
+      question: "What did Mon feel like after the session was over and Re said \"Ok, goodnight then\"\
+      ? (with that Re smile he saw for the first time)",
+      options: [
+        "Yeah yeah goodnight..damn need to find a way to hit that",
+        "Goodnight? :(",
+        "Whew yeah, goodnight already",
+        "Goodnighttt. Hmm who's the next girl I gotta shoot my shot to here?"
+      ],
+      correctAnswer: "Goodnight? :("
+    },
+    {
+      id: 'q4',
+      question: "When Mon came to Re after the session, he:",
+      options: [
+        "Do a lame indirect convo starter",
+        "Say a flirty one liner",
+        "Almost direct: Hey, wanna take a walk? Wanted to talk to you aise hi",
+        "Go all out guns blazing. Man knows what he wants when he sees it types: Hey, can I have your number?"
+      ],
+      correctAnswer: "Go all out guns blazing. Man knows what he wants when he sees it types: Hey, can I have your number?"
+    }
