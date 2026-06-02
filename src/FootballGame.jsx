@@ -318,7 +318,7 @@ export default function FootballGame({ onGameWon, isComplete }) {
             <div className="bg-emerald-950/40 border-2 border-emerald-500 text-emerald-300 p-5 rounded-xl text-xs leading-relaxed space-y-2 shadow-inner">
               <span className="text-xl block font-serif">⚽🏆 Re Takes the Match!</span>
               <p>
-                "Ah! You completely nutmegged me and slotted it right into the net! I guess you weren't kidding about your coordination. Even with a multi-city internet delay, you completely out-dribbled me. You win this round, best friend!"
+                "Nicely done Re!"
               </p>
             </div>
           )}
@@ -327,7 +327,7 @@ export default function FootballGame({ onGameWon, isComplete }) {
             <div className="bg-blue-950/40 border-2 border-blue-500 text-blue-300 p-5 rounded-xl text-xs leading-relaxed space-y-2 shadow-inner">
               <span className="text-xl block font-serif">🧤⛔ Mon Seals the Goal!</span>
               <p>
-                "Golazo! I completely anticipated that angle, intercepted your push, and ran it all the way back into your net! Just like our legendary match during Day 3 of Nishtha. History tracks itself beautifully."
+                "One year on..and same result :p"
               </p>
             </div>
           )}
